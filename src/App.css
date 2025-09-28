@@ -1,0 +1,141 @@
+/* Root theme variables */
+:root {
+  --bg-dark: #0f0f1a;
+  --bg-light: #f4f7fb;
+  --btn-dark: #1e1e2f;
+  --btn-light: #ffffff;
+  --text-dark: #ffffff;
+  --text-light: #111111;
+  --accent: #4cafef;
+  --equal: #ff9800;
+  --danger: #f44336;
+  --success: #34c759;
+}
+
+/* App wrapper */
+.app {
+  max-width: 380px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark & Light modes */
+.dark.app {
+  background: linear-gradient(145deg, #0f0f1a, #1e1e2f);
+  color: var(--text-dark);
+}
+
+.light.app {
+  background: linear-gradient(145deg, #e9eef7, #ffffff);
+  color: var(--text-light);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.toggle-btn {
+  border: none;
+  background: var(--accent);
+  color: white;
+  padding: 7px 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: 0.3s;
+  box-shadow: 0px 4px 10px rgba(76, 175, 239, 0.4);
+}
+
+.toggle-btn:hover {
+  background: #2196f3;
+}
+
+/* Screen */
+.calculator-screen {
+  width: 100%;
+  padding: 18px;
+  font-size: 1.6rem;
+  text-align: right;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: inset 2px 2px 6px rgba(0, 0, 0, 0.3),
+              inset -2px -2px 6px rgba(255, 255, 255, 0.1);
+  color: inherit;
+}
+
+/* Keys Grid */
+.calculator-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.calculator-keys button {
+  padding: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark Mode Buttons */
+.dark .calculator-keys button {
+  background: var(--btn-dark);
+  color: var(--text-dark);
+}
+
+/* Light Mode Buttons */
+.light .calculator-keys button {
+  background: var(--btn-light);
+  color: var(--text-light);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover Effect */
+.calculator-keys button:hover {
+  transform: translateY(-3px);
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0px 6px 14px rgba(76, 175, 239, 0.6);
+}
+
+/* Operators */
+.operator {
+  background: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* Equal Button */
+.equal {
+  grid-column: span 1;
+  background: var(--equal) !important;
+  color: white !important;
+}
+
+/* Zero button spans 2 columns */
+.zero {
+  grid-column: span 2;
+}
